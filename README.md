@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋, I'm Ayush!
+- 🌱 I’m learning development and ml
+- 💻 I love working on C++ and Node.js projects
+- 📚 Currently exploring Machine Learning
+- ⚡ Fun fact: I’m part of the Society of Automotive Engineering at my college
 
-<!--
-**H0rridHenry/H0rridHenry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 My Skills
+- C++ | C | Python | Node.js | GitHub |  Java 
 
-Here are some ideas to get you started:
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=H0rridHenry&show_icons=true&theme=radical)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://linkedin.com/in/ayush-achin-812a8928b/)
